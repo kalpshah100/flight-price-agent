@@ -6,10 +6,11 @@ import base64
 def handler(pd: "pipedream"):
 
     # ── YOUR VALUES ──────────────────────────
-    SERPAPI_KEY  = "8f2f737f10adac7a8e0ec2ab70d840b1ba623e4f87919dfe1599dccb37263de1"
-    TWILIO_SID   = "AC78a48aaa7314026738bed44f3d09d50e"
-    TWILIO_TOKEN = "f85cfc0eedbd62c35e410b184fb68145"
-    MY_WHATSAPP  = "+15483337457"
+    SERPAPI_KEY      = "your_serpapi_key_here"
+    TWILIO_SID       = "your_twilio_sid_here"
+    TWILIO_TOKEN     = "your_twilio_token_here"
+    CALLMEBOT_APIKEY = "your_callmebot_key_here"
+    PHONE_NUMBER     = "your_phone_number_here"
     THRESHOLD    = 1900  # change to your real budget later e.g. 750
 
     # ── YOUR FLIGHT ──────────────────────────
@@ -74,8 +75,8 @@ def handler(pd: "pipedream"):
         duration = cheapest.get("total_duration", "N/A")
         stops    = len(flights_list) - 1 if flights_list else 0
 
-        CALLMEBOT_APIKEY = "9183204"  # paste your key here
-        PHONE_NUMBER     = "15483337457"             # your number WITHOUT + sign
+        CALLMEBOT_APIKEY = "your_callmebot_key_here"  # paste your key here
+        PHONE_NUMBER     = "your_phone_number_here"             # your number WITHOUT + sign
 
         # Get booking link from SerpApi result
       # Get booking link
